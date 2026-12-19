@@ -36,6 +36,15 @@ python serve.py
 
 The server itself needs no packages, so `python3 serve.py` also works without the environment.
 
+### One-click start (Windows + WSL)
+
+`start.sh` starts the server, waits until it is up and opens http://localhost:3000 in your Windows browser. If the server is already running, it just opens the browser. Close the window to stop the server.
+
+A desktop shortcut runs it through WSL:
+
+- Target: `C:\Windows\System32\wsl.exe -d Ubuntu-20.04 --cd /root/projects/faanggrind -- ./start.sh`
+- Icon (optional): `\\wsl.localhost\Ubuntu-20.04\root\projects\faanggrind\mirror\favicon.ico`
+
 ## Requirements
 
 - Python 3.7 or newer. Nothing else is needed to run the server, since `serve.py` uses only the standard library.
